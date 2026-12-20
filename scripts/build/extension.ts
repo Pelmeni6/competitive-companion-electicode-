@@ -92,7 +92,7 @@ await Promise.all(
 
           manifest.browser_specific_settings = {
             gecko: {
-              id: '{74e326aa-c645-4495-9287-b6febc5565a7}',
+              id: '{a5578f27-c577-4d3e-89d4-e12aec97d409}',
               data_collection_permissions: {
                 required: ['websiteContent'],
               },

@@ -1,6 +1,6 @@
 {
   "name": "competitive-companion",
-  "productName": "Competitive Companion",
+  "productName": "Competitive Companion Electicode",
   "version": "2.65.0",
   "description": "Parses competitive programming problems and sends them to various tools like CP Editor and CPH.",
   "repository": "https://github.com/jmerle/competitive-companion",
@@ -27,7 +27,8 @@
     "fix": "pnpm run --sequential \"/^fix:.*/\"",
     "fix:eslint": "pnpm lint:eslint --fix",
     "fix:prettier": "prettier --write --ignore-path .gitignore \"**/*.{ts,js,cts,html,yml,json}\"",
-    "test": "pnpm build:test && jest tests/parsers.spec.ts",
+    "test": "pnpm build:test && cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/parsers.spec.ts tests/electicode.spec.ts",
+    "test:electicode": "pnpm build:test && cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/electicode.spec.ts",
     "test:no-headless": "cross-env HEADLESS=false pnpm test",
     "start:chrome": "tsx scripts/start/chrome.ts",
     "start:firefox": "tsx scripts/start/firefox.ts",

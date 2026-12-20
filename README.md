@@ -81,6 +81,7 @@ A browser extension which parses competitive programming problems from various o
 | DOMjudge                   |                | ✔              |
 | DotOJ                      | ✔              | ✔              |
 | Eolymp                     | ✔              | ✔              |
+| Electicode                 | ✔              | ✔              |
 | ECNU Online Judge          | ✔              | ✔              |
 | FZU Online Judge           | ✔              | ✔              |
 | Google Coding Competitions | ✔              |                |
